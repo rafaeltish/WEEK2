@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="An HTML5 page with lists, tables, media, and a complete validated form." />
+  <meta name="author" content="Raphael Mutinda" />
+  <title>HTML5 Enhanced Form Example</title>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Welcome to My HTML5 Showcase</h1>
+    <p>Demonstrating lists, tables, media, and a validated HTML5 form.</p>
+  </header>
+  <!-- Section: Lists -->
+  <section>
+    <h2>Top 3 Web Development Skills</h2>
+    <ol>
+      <li>HTML5 & Accessibility</li>
+      <li>CSS3 & Responsive Design</li>
+      <li>JavaScript & Interactivity</li>
+    </ol>
+    <h2>HTML5 Features</h2>
+    <ul>
+      <li>Semantic elements for structure</li>
+      <li>Native form validation</li>
+      <li>Built-in multimedia support</li>
+    </ul>
+  </section>
+
+  <!-- Section: Table -->
+  <section>
+    <h2>Course Schedule</h2>
+    <table border="1">
+      <caption>Weekly Web Development Topics</caption>
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Topic</th>
+          <th>Duration</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Monday</td>
+          <td>HTML5 Basics</td>
+          <td>2 hours</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>CSS Fundamentals</td>
+          <td>2 hours</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>JavaScript Introduction</td>
+          <td>3 hours</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Section: Media -->
+  <section>
+    <h2>Media Showcase</h2>
+    <image>
+      <img src="https://images.pexels.com/photos/4709288/pexels-photo-4709288.jpeg" alt="Student Learning image" height="350" width="500"/>
+    </image>
+
+    <h3>Audio Example</h3>
+    <audio controls>
+      <source src="c:\Users\HP\Downloads\Video\POP SMOKE - DIOR (OFFICIAL VIDEO)_2.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <h3>Video Example</h3>
+    <video controls width="640" height="360">
+      <source src="https://videos.pexels.com/video-files/31575746/13456574_2560_1440_30fps.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- Section: Form -->
+  <section>
+    <h2>Registration Form</h2>
+    <form>
+      <fieldset>
+        <legend>Personal Details</legend>
+        
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Raphael" required minlength="3">
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="example@mail.com" required autocomplete="email">
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="0714556458" pattern="[0-9]{10}" required>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Account Details</legend>
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required minlength="4" maxlength="12">
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required minlength="6">
+
+        <label for="confirm-password">Confirm Password:</label>
+        <input type="password" id="confirm-password" name="confirm-password" required minlength="6">
+
+        <label>
+          <input type="checkbox" name="terms" required>
+          I agree to the terms and conditions
+        </label>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferences</legend>
+        <p>Choose your preferred contact method:</p>
+        <label><input type="radio" name="contact" value="email" required> Email</label>
+        <label><input type="radio" name="contact" value="phone"> Phone</label>
+
+        <p>Select your interests:</p>
+        <select name="interests" required>
+          <option value="">--Please choose--</option>
+          <option value="html">HTML5</option>
+          <option value="css">CSS3</option>
+          <option value="js">JavaScript</option>
+        </select>
+      </fieldset>
+
+      <button type="submit">Register</button>
+      <button type="reset">Reset</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 HTML5 Showcase. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
